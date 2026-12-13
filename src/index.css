@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.arabic-text {
+  font-family: 'Amiri', serif;
+  direction: rtl;
+  line-height: 2;
+}
+
+@keyframes waveMove {
+  0% { transform: translateX(0); }
+  50% { transform: translateX(-40px); }
+  100% { transform: translateX(0); }
+}
+
+@keyframes cloudDrift {
+  0% { transform: translateX(-20px); }
+  50% { transform: translateX(25px); }
+  100% { transform: translateX(-20px); }
+}
+
+@keyframes parallaxScroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-wave {
+  animation: waveMove 4.5s ease-in-out infinite;
+}
+
+.animate-cloud {
+  animation: cloudDrift 7s ease-in-out infinite;
+}
+
+.animate-parallax {
+  animation: parallaxScroll 14s linear infinite;
+}
+
+.btn-3d {
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+.btn-3d:active {
+  transform: translateY(4px);
+}
